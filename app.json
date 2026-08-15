@@ -1,0 +1,20 @@
+{
+  "expo": {
+        "name": "expo-router-template",
+        "slug": "expo-router-template",
+        "version": "1.0.0",
+        "orientation": "portrait",
+        "scheme": "exporoutertemplate",
+        "userInterfaceStyle": "automatic",
+        "plugins": [
+            "expo-router"
+        ],
+        "experiments": {
+            "typedRoutes": true,
+            "reactCompiler": true
+        },
+        "android": {
+            "package": "com.anonymous.exporoutertemplate"
+        }
+    }
+}
